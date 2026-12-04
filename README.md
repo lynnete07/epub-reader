@@ -1,5 +1,7 @@
 # LightReader — 轻量级 EPUB 阅读器
 
+**简体中文** | [English](README_EN.md)
+
 LightReader 是一个基于浏览器的轻量级 EPUB 电子书阅读器，提供简洁、优雅的阅读体验，支持「🧩浏览器插件」自由扩展。无需注册、无需上传，文件完全留在本地，打开即读。
 
 **在线使用：<https://epub-reader-rust.vercel.app/>**
